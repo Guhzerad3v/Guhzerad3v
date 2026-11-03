@@ -37,12 +37,3 @@ Português (nativo) · Inglês (fluente) · Espanhol (fluente)
 <a href="https://www.linkedin.com/in/gustavo-ferreira-rodrigues/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:gugudeja@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
-
----
-
-<details>
-<summary>📊 Benchmarking de perfis (atividade A2)</summary>
-
-Analisando dez perfis de referência em IA e LLMs, como os de Andrej Karpathy, Sebastián Ramírez (FastAPI), Chip Huyen e Jeffrey Morgan (Ollama), percebi que o mais importante não é ter muitos badges, e sim clareza. Em poucas linhas, cada um diz quem é e o que faz, e o resto do perfil leva direto aos projetos. Alguns perfis famosos nem têm README, porque os projetos fixados já falam por si. Nos repositórios em destaque, os nomes são curtos e padronizados, e a documentação segue quase sempre o mesmo roteiro: o que o projeto resolve, como instalar, um exemplo de uso e imagens ou demonstrações. Também é comum ter licença definida, como MIT ou Apache 2.0, e topics para facilitar a busca. Outra coisa que notei é que boa parte da atividade dessas pessoas aparece em organizações e projetos da comunidade. Com base nisso, organizei meu GitHub com uma apresentação curta em formato de história, a minha stack separada por categoria, os projetos principais em destaque e links diretos de contato, buscando um perfil limpo e focado em IA e automação.
-
-</details>

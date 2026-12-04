@@ -1,140 +1,87 @@
-<!-- Cabeçalho animado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:6d28d9,100:06b6d4&text=Gustavo%20Ferreira&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Automação%20•%20Dados%20•%20IA%20Aplicada&descAlignY=58&descSize=18&animation=fadeIn" alt="Gustavo Ferreira" width="100%" />
-</p>
-
-<!-- Texto digitando -->
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=640&lines=Estudante+de+ADS+em+Bras%C3%ADlia+%F0%9F%87%A7%F0%9F%87%B7;Automatizo+processos+com+n8n+e+Python+%E2%9A%99%EF%B8%8F;Construo+pipelines+RAG+e+agentes+de+IA+%F0%9F%A4%96;Penso+primeiro+no+problema+do+neg%C3%B3cio+%F0%9F%8E%AF" alt="Typing SVG" />
-  </a>
+  <img src="./assets/header.svg" alt="Gustavo Ferreira — Transformo processos manuais em fluxos que rodam sozinhos" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/🟢_Disponível_para_estágio-Automação_•_Dados_•_IA-22c55e?style=for-the-badge&labelColor=0f172a" alt="Disponível para estágio" />
-  <br/>
-  <img src="https://img.shields.io/badge/📍_Brasília--DF-0f172a?style=flat-square" alt="Brasília-DF" />
-  <img src="https://img.shields.io/badge/🎓_ADS_UDF-conclusão_dez%2F2027-6d28d9?style=flat-square&labelColor=0f172a" alt="ADS UDF" />
-  <img src="https://img.shields.io/badge/Azure-AZ--900-0078D4?style=flat-square&logo=microsoftazure&logoColor=white&labelColor=0f172a" alt="AZ-900" />
-  <img src="https://komarev.com/ghpvc/?username=Guhzerad3v&style=flat-square&color=06b6d4&label=visitas" alt="Visitas" />
+  <a href="https://www.linkedin.com/in/gustavo-ferreira-rodrigues/"><img src="https://img.shields.io/badge/LinkedIn-0E1116?style=for-the-badge&logo=linkedin&logoColor=FF7A59" alt="LinkedIn" /></a>
+  <a href="mailto:gugudeja@gmail.com"><img src="https://img.shields.io/badge/Email-0E1116?style=for-the-badge&logo=gmail&logoColor=FF7A59" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Azure-AZ--900-0E1116?style=for-the-badge&logo=microsoftazure&logoColor=FF7A59&labelColor=0E1116" alt="AZ-900" />
 </p>
 
----
+## 👋 Sobre mim
 
-## 👨‍💻 Sobre mim
+- 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** no UDF, em Brasília (conclusão em dez/2027)
+- ⚙️ Automatizo processos com **n8n, Python e IA**, e construo pipelines **RAG** e agentes
+- 🍔 Vim da operação (estoque e delivery), então penso primeiro no problema do negócio, depois no código
+- 🧑‍💻 Lidero o **Grupo 7** no SistePeças, sistema feito para um cliente real
+- 🌎 Português, inglês e espanhol
 
-```python
-class Gustavo:
-    def __init__(self):
-        self.local      = "Brasília, DF 🇧🇷"
-        self.formacao   = "Análise e Desenvolvimento de Sistemas — UDF"
-        self.foco       = ["Automação de processos", "Dados", "IA aplicada (RAG, agentes)"]
-        self.agora      = "Liderando o Grupo 7 no SistePeças, projeto para cliente real"
-        self.estudando  = ["Arquitetura de sistemas", "Prompt engineering", "Busca vetorial"]
-        self.idiomas    = ["Português (nativo)", "Inglês (fluente)", "Espanhol (fluente)"]
-        self.meta       = "Engenheiro de Software focado em IA aplicada e automação"
+## 🛠️ Stack
 
-    def diferencial(self):
-        return "Vim da operação (estoque e delivery) — penso primeiro no problema do negócio."
-```
+**Linguagens e backend**<br/>
+<img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/FastAPI-161B22?style=flat-square&logo=fastapi&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/JavaScript-161B22?style=flat-square&logo=javascript&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/TypeScript-161B22?style=flat-square&logo=typescript&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/Node.js-161B22?style=flat-square&logo=nodedotjs&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/React-161B22?style=flat-square&logo=react&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/C-161B22?style=flat-square&logo=c&logoColor=FF7A59" />
 
----
+**Dados**<br/>
+<img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/pgvector-161B22?style=flat-square&logo=postgresql&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/Supabase-161B22?style=flat-square&logo=supabase&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/MySQL-161B22?style=flat-square&logo=mysql&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/SQLite-161B22?style=flat-square&logo=sqlite&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/Power_BI-161B22?style=flat-square&logo=powerbi&logoColor=FF7A59" />
 
-## 🛠️ Tech Stack
+**IA e automação**<br/>
+<img src="https://img.shields.io/badge/n8n-161B22?style=flat-square&logo=n8n&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/Ollama-161B22?style=flat-square&logo=ollama&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/Anthropic_API-161B22?style=flat-square&logo=anthropic&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/RAG_·_Agentes-161B22?style=flat-square" />
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,ts,c,html,fastapi,react,nodejs&theme=dark" alt="Linguagens e frameworks" />
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres,supabase,docker,git,github,vscode,azure&theme=dark" alt="Dados e ferramentas" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" alt="Ollama" />
-  <img src="https://img.shields.io/badge/Anthropic_API-191919?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic API" />
-  <img src="https://img.shields.io/badge/pgvector-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="pgvector" />
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
-</p>
-
----
+**Ferramentas**<br/>
+<img src="https://img.shields.io/badge/Docker-161B22?style=flat-square&logo=docker&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/Git-161B22?style=flat-square&logo=git&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/Azure-161B22?style=flat-square&logo=microsoftazure&logoColor=FF7A59" />
+<img src="https://img.shields.io/badge/VS_Code-161B22?style=flat-square&logo=visualstudiocode&logoColor=FF7A59" />
 
 ## 🚀 Projetos em destaque
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 <a href="https://github.com/Guhzerad3v/Da-at">Da'at — RAG + Obsidian</a></h3>
-      <p>"Segundo cérebro" com múltiplos agentes: busca contextual nas minhas notas usando LLMs e busca vetorial.</p>
-      <p>
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
-        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" />
-        <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      </p>
+      <h3>🧠 <a href="https://github.com/Guhzerad3v/Da-at">Da'at</a></h3>
+      <p>"Segundo cérebro" com múltiplos agentes de IA: busca contextual nas minhas notas com RAG e busca vetorial.</p>
+      <code>FastAPI</code> <code>Supabase</code> <code>pgvector</code> <code>React</code>
     </td>
     <td width="50%" valign="top">
-      <h3>💳 <a href="https://github.com/Guhzerad3v/troco-certo">Troco Certo</a></h3>
-      <p>Site de controle de finanças pessoais, com visual inspirado em carteira digital. Projeto do semestre, em desenvolvimento.</p>
-      <p>
-        <img src="https://img.shields.io/badge/status-em_desenvolvimento-f59e0b?style=flat-square" />
-      </p>
+      <h3>⚙️ Automações de delivery</h3>
+      <p>Fluxos em n8n integrando APIs de pedidos (iFood e Saipos) para tirar trabalho manual da operação.</p>
+      <code>n8n</code> <code>Docker</code> <code>APIs REST</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>🔎 Plataforma de Headhunting</h3>
       <p>Agente local de pesquisa de talentos, pensado para privacidade e baixo custo.</p>
-      <p>
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" />
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      </p>
+      <code>n8n</code> <code>Docker</code> <code>Ollama</code> <code>Python</code>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Automações de delivery</h3>
-      <p>Fluxos em n8n integrando APIs de pedidos (iFood, Saipos) para tirar trabalho manual da operação.</p>
-      <p>
-        <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-        <img src="https://img.shields.io/badge/APIs-REST-0f172a?style=flat-square" />
-      </p>
+      <h3>💳 <a href="https://github.com/Guhzerad3v/troco-certo">Troco Certo</a></h3>
+      <p>Site de controle de finanças pessoais. Projeto do semestre, em desenvolvimento.</p>
+      <code>em desenvolvimento</code>
     </td>
   </tr>
 </table>
 
----
+## 🐍 Atividade
 
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Guhzerad3v&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa&icon_color=06b6d4&locale=pt-br&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Guhzerad3v&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=a78bfa&locale=pt-br" alt="Linguagens mais usadas" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Guhzerad3v&theme=tokyonight&hide_border=true&background=0f172a&ring=a78bfa&fire=06b6d4&currStreakLabel=a78bfa&locale=pt_br" alt="Sequência de commits" />
-</p>
-
-<!-- Cobrinha comendo os commits (gerada pelo workflow .github/workflows/snake.yml) -->
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Guhzerad3v/Guhzerad3v/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Guhzerad3v/Guhzerad3v/output/github-snake.svg" />
-    <img alt="Cobrinha comendo meus commits" src="https://raw.githubusercontent.com/Guhzerad3v/Guhzerad3v/output/github-snake-dark.svg" />
+    <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/Guhzerad3v/Guhzerad3v/output/github-snake-dark.svg" />
   </picture>
-</p>
-
----
-
-## 📫 Vamos conversar?
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/gustavo-ferreira-rodrigues/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:gugudeja@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-<!-- Rodapé animado -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:06b6d4,50:6d28d9,100:0f172a" width="100%" alt="" />
 </p>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Gustavo Ferreira — Transformo processos manuais em fluxos que rodam sozinhos">
+<style>
+  .flow { animation: dash 1.2s linear infinite; }
+  @keyframes dash { to { stroke-dashoffset: -18; } }
+  .pulse { animation: glow 2.4s ease-in-out infinite; }
+  @keyframes glow { 0%,100% { stroke-opacity: 1; } 50% { stroke-opacity: 0.35; } }
+  .dot { animation: blink 1.6s ease-in-out infinite; }
+  @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0.25; } }
+  .cursor { animation: caret 1s steps(1) infinite; }
+  @keyframes caret { 50% { opacity: 0; } }
+  .rise { opacity: 0; animation: up 0.8s ease-out forwards; }
+  @keyframes up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+</style>
+<defs><clipPath id="card"><rect width="1200" height="330" rx="18"/></clipPath></defs>
+<g clip-path="url(#card)"><rect width="1200" height="330" fill="#0E1116"/><rect width="1200" height="6" fill="#FF7A59"/></g>
+<text x="56" y="78" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" letter-spacing="1.6" fill="#9CA3AF">GUSTAVO FERREIRA · AUTOMAÇÃO &amp; IA APLICADA</text>
+<g class="rise">
+  <text x="54" y="138" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#F5F5F4">Transformo processos manuais</text>
+  <text x="54" y="192" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1" fill="#F5F5F4">em fluxos que <tspan fill="#FF7A59">rodam sozinhos.</tspan></text>
+</g>
+<g transform="translate(56,250)">
+  <rect width="290" height="36" rx="18" fill="#161B22" stroke="#2A313C"/>
+  <circle class="dot" cx="22" cy="18" r="5" fill="#4ADE80"/>
+  <text x="38" y="23" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#F5F5F4">Disponível para estágio · Brasília-DF</text>
+</g>
+<text x="700" y="98" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" letter-spacing="1.2" fill="#9CA3AF">// manual → automático</text>
+<g transform="translate(700,118)">
+    <rect width="128" height="112" rx="14" fill="#161B22" stroke="#2A313C" stroke-width="1.5"/>
+    <rect x="14" y="14" width="36" height="36" rx="10" fill="#1F2630"/>
+    <g transform="translate(20,20)" fill="none" stroke="#E5E7EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></g>
+    <text x="14" y="76" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#9CA3AF">ENTRADA</text>
+    <text x="14" y="96" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F5F4">Pedido chega</text>
+  </g>
+<g transform="translate(836,174)"><path class="flow" style="animation-delay:0s" d="M0 0h30" fill="none" stroke="#FF7A59" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/><path d="M27 -5l6 5-6 5" fill="none" stroke="#4B5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(876,118)">
+    <rect class="pulse" width="128" height="112" rx="14" fill="#161B22" stroke="#FF7A59" stroke-width="1.5"/>
+    <rect x="14" y="14" width="36" height="36" rx="10" fill="#1F2630"/>
+    <g transform="translate(20,20)" fill="none" stroke="#FF7A59" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="19" cy="18" r="2.5"/><path d="M7.5 12h4l4-5"/><path d="M11.5 12l4 5"/></g>
+    <text x="14" y="76" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#9CA3AF">N8N + IA</text>
+    <text x="14" y="96" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F5F4">Processa</text>
+  </g>
+<g transform="translate(1012,174)"><path class="flow" style="animation-delay:0.3s" d="M0 0h30" fill="none" stroke="#FF7A59" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 5"/><path d="M27 -5l6 5-6 5" fill="none" stroke="#4B5563" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g transform="translate(1052,118)">
+    <rect width="128" height="112" rx="14" fill="#161B22" stroke="#2A313C" stroke-width="1.5"/>
+    <rect x="14" y="14" width="36" height="36" rx="10" fill="#1F2630"/>
+    <g transform="translate(20,20)" fill="none" stroke="#4ADE80" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9.5"/></g>
+    <text x="14" y="76" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8" fill="#9CA3AF">SAÍDA</text>
+    <text x="14" y="96" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F5F5F4">Estoque ok</text>
+  </g>
+</svg>
